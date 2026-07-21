@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "core",
+    "demons/Shin-Z0",
+    "tui/bio-monitor"
+]
+resolver = "2"
